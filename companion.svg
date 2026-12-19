@@ -385,14 +385,14 @@
 <text x="412" y="140" class="mono" font-size="21" fill="#16213e">hi, i'm <tspan fill="#2563eb" font-weight="bold">mamskie</tspan></text>
 <text class="mono l2" x="412" y="168" font-size="17" fill="#16213e">it support + automation</text>
 <text class="mono l3" x="412" y="194" font-size="17" fill="#16213e">from <tspan fill="#2563eb" font-weight="bold">surabaya</tspan></text></g>
-<g class="mono" font-size="15">
-<text x="668" y="118" fill="#8fb3e8" letter-spacing="2">MOOD</text><text x="772" y="118" fill="#f4f6fb">focused</text>
-<text x="668" y="152" fill="#8fb3e8" letter-spacing="2">BUILDS</text><text x="772" y="152" fill="#f4f6fb">agents + systems</text>
-<text x="668" y="186" fill="#8fb3e8" letter-spacing="2">STACK</text><text x="772" y="186" fill="#f4f6fb">laravel · vue · ai</text>
-<text x="668" y="220" fill="#8fb3e8" letter-spacing="2">LOVE</text>
+<g class="mono" font-size="14">
+<text x="656" y="118" fill="#8fb3e8" letter-spacing="2">MOOD</text><text x="748" y="118" fill="#f4f6fb">focused</text>
+<text x="656" y="152" fill="#8fb3e8" letter-spacing="2">BUILDS</text><text x="748" y="152" fill="#f4f6fb">agents+systems</text>
+<text x="656" y="186" fill="#8fb3e8" letter-spacing="2">STACK</text><text x="748" y="186" fill="#f4f6fb">laravel·vue·ai</text>
+<text x="656" y="220" fill="#8fb3e8" letter-spacing="2">LOVE</text>
 </g>
-<g fill="#38bdf8"><rect x="772" y="208" width="14" height="12"/><rect x="790" y="208" width="14" height="12"/><rect x="808" y="208" width="14" height="12"/><rect x="826" y="208" width="14" height="12"/><rect x="844" y="208" width="14" height="12"/><rect x="862" y="208" width="14" height="12"/></g>
+<g fill="#38bdf8"><rect x="748" y="208" width="14" height="12"/><rect x="766" y="208" width="14" height="12"/><rect x="784" y="208" width="14" height="12"/><rect x="802" y="208" width="14" height="12"/><rect x="820" y="208" width="14" height="12"/><rect x="838" y="208" width="14" height="12"/></g>
 <g fill="#1d3a7d"><rect x="880" y="208" width="0" height="12"/></g>
-<text x="668" y="282" class="mono" font-size="14" fill="#c9d4ea">it hoards my commits</text>
-<text x="668" y="306" class="mono" font-size="14" fill="#c9d4ea">no commits, it naps</text>
+<text x="656" y="282" class="mono" font-size="14" fill="#c9d4ea">it hoards my commits</text>
+<text x="656" y="306" class="mono" font-size="14" fill="#c9d4ea">no commits, it naps</text>
 </svg>
